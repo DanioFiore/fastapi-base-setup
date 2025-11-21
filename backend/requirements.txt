@@ -1,0 +1,8 @@
+fastapi[standard]
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+sqlalchemy>=2.0
+asyncmy
+alembic
+passlib[bcrypt]
